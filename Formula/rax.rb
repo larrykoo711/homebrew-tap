@@ -1,26 +1,26 @@
 class Rax < Formula
   desc "Standalone CLI for Rax cloud onboarding and operations (zero Python/az CLI dependencies)"
   homepage "https://github.com/larrykoo711/rax-cli"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/larrykoo711/rax-cli/releases/download/v0.7.0/rax-v0.7.0-darwin-arm64.tar.gz"
-      sha256 "9a564708a88125a05a46581a001826d81b9772d184786ea2d3f37f4949b66f3e"
+      url "https://github.com/larrykoo711/rax-cli/releases/download/v0.8.0/rax-v0.8.0-darwin-arm64.tar.gz"
+      sha256 "720858fd4f729710702f4cbbf1c9e40b45cfaa7e9fdcbdfbc5b8c44afff7ec52"
     else
-      url "https://github.com/larrykoo711/rax-cli/releases/download/v0.7.0/rax-v0.7.0-darwin-amd64.tar.gz"
-      sha256 "b79c4e93dc6f14a08bf213d218ebe46cbf219aaf283b9bbdc09591f4c5c9f1a8"
+      url "https://github.com/larrykoo711/rax-cli/releases/download/v0.8.0/rax-v0.8.0-darwin-amd64.tar.gz"
+      sha256 "14e1e9a6c7faf67a8915e40b4e5f4f4b898d95eb3c497b9d9ad00e704edf7690"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/larrykoo711/rax-cli/releases/download/v0.7.0/rax-v0.7.0-linux-arm64.tar.gz"
-      sha256 "749271b30593381aed7948d6904c2f49871d47045103ca2da3bfa090bd17e388"
+      url "https://github.com/larrykoo711/rax-cli/releases/download/v0.8.0/rax-v0.8.0-linux-arm64.tar.gz"
+      sha256 "efb7881d643e1cc895b1ebcfcd69e4237ca97afe19ea4f72893cc9dd19c96dd1"
     else
-      url "https://github.com/larrykoo711/rax-cli/releases/download/v0.7.0/rax-v0.7.0-linux-amd64.tar.gz"
-      sha256 "1224710dfb527dc20fd5cd82e694eec8f48ed816d298c9b7d1541a50da8042ac"
+      url "https://github.com/larrykoo711/rax-cli/releases/download/v0.8.0/rax-v0.8.0-linux-amd64.tar.gz"
+      sha256 "90fc63c593c16e01bd4b6c7cdec9b2824578492206b9d314fc2bd1c5378e4162"
     end
   end
 
